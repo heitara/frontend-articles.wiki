@@ -1,0 +1,1 @@
+Simple explanation what's git and how to use it.
